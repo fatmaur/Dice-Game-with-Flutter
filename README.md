@@ -1,0 +1,1 @@
+Hi there, my name is Fatmanur. This is my first flutter project ever. I started learning flutter a week ago. I am very exited about this journey. And I am very proud with this app. Even though it is the simplest thing that can I build, it doesn't change the fact that I built something. Anyway, see you on other projects.
