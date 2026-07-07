@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'dart:math';
 
 final randomizer = Random();
@@ -14,7 +15,9 @@ class DiceAndButton extends StatefulWidget {
 }
 
 class _DiceAndButtonState extends State<DiceAndButton> {
-  void rollDice() {
+  void rollDice() async {
+    await HapticFeedback.lightImpact();
+
     setState(() {
       diceNumber = randomizer.nextInt(6) + 1;
     });
